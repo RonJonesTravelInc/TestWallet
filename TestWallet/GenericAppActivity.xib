@@ -26,12 +26,23 @@
                         <action selector="wallet:" destination="-1" eventType="touchUpInside" id="E3G-8p-CTj"/>
                     </connections>
                 </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CfM-92-963">
+                    <rect key="frame" x="139" y="476" width="115" height="35"/>
+                    <color key="tintColor" systemColor="systemPinkColor"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Pass Button"/>
+                    <connections>
+                        <action selector="passBtn:" destination="-1" eventType="touchUpInside" id="dih-HH-fCI"/>
+                    </connections>
+                </button>
             </subviews>
             <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
             <color key="backgroundColor" systemColor="systemBackgroundColor"/>
             <constraints>
                 <constraint firstItem="tmt-Yy-gkN" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="6AR-28-IC4"/>
                 <constraint firstItem="tmt-Yy-gkN" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="8LQ-QO-opZ"/>
+                <constraint firstItem="CfM-92-963" firstAttribute="top" secondItem="tmt-Yy-gkN" secondAttribute="bottom" constant="7.3333333333333144" id="9AR-On-ZxL"/>
+                <constraint firstItem="CfM-92-963" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="hnB-Te-onn"/>
             </constraints>
             <point key="canvasLocation" x="28" y="20"/>
         </view>
@@ -39,6 +50,9 @@
     <resources>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
